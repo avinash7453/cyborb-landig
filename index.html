@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS-X // Cybernetic Enhancement Protocol</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cyberpunk Grid Background Overlay -->
+    <div class="cyber-grid"></div>
+
+    <!-- Header / Navigation -->
+    <header class="cyber-header">
+        <div class="logo-container">
+            <span class="logo-icon">⚡</span>
+            <span class="logo-text">NEXUS<span class="highlight">//</span>X</span>
+        </div>
+        <nav class="cyber-nav">
+            <a href="#features" class="nav-link">MODULES</a>
+            <a href="#diagnostics" class="nav-link">DIAGNOSTICS</a>
+            <a href="#specs" class="nav-link">SPECS</a>
+            <button id="cta-trigger-nav" class="cyber-btn-outline">INITIALIZE</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="status-badge">
+                <span class="pulse-dot"></span> STATUS: SYSTEM ONLINE // V4.08
+            </div>
+            <h1 class="hero-title">TRANSCEND <span class="glitch-text" data-text="BIOLOGY">BIOLOGY</span></h1>
+            <p class="hero-subtitle">
+                Next-generation neural implants and cybernetic integration layers engineered to unlock maximum human performance metrics.
+            </p>
+            <div class="hero-actions">
+                <button id="cta-trigger-hero" class="cyber-btn-primary">DEPLOY UPGRADE</button>
+                <a href="#features" class="cyber-btn-secondary">EXPLORE TECH</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hologram-container">
+                <div class="scanner-line"></div>
+                <div class="cyber-core">
+                    <div class="core-ring ring-1"></div>
+                    <div class="core-ring ring-2"></div>
+                    <div class="core-ring ring-3"></div>
+                    <div class="core-center">CORE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diagnostics / Metrics Section -->
+    <section id="diagnostics" class="diagnostics-section">
+        <div class="section-header">
+            <h2>// REAL-TIME TELEMETRY</h2>
+            <p>Live operational outputs across connected organic nodes.</p>
+        </div>
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <span class="metric-label">Neural Latency</span>
+                <span class="metric-value" id="latency-val">0.14ms</span>
+                <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Synaptic Sync</span>
+                <span class="metric-value" id="sync-val">99.8%</span>
+                <div class="progress-bar"><div class="progress-fill" style="width: 99%;"></div></div>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Core Stability</span>
+                <span class="metric-value">OPTIMAL</span>
+                <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Modules Section -->
+    <section id="features" class="features-section">
+        <div class="section-header">
+            <h2>// AUGMENTATION MODULES</h2>
+            <p>Select your tier of physiological transformation.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="card-corner top-left"></div>
+                <div class="card-corner bottom-right"></div>
+                <div class="feature-icon">🧠</div>
+                <h3>Neural Cortex Link</h3>
+                <p>Direct optic-to-cloud data ingestion with zero-latency visual processing overlays.</p>
+                <span class="module-id">MOD // 01</span>
+            </div>
+            <div class="feature-card">
+                <div class="card-corner top-left"></div>
+                <div class="card-corner bottom-right"></div>
+                <div class="feature-icon">🦾</div>
+                <h3>Titanium Actuators</h3>
+                <p>Carbon-nanotube muscle fibers delivering 400% baseline output torque and reflex speed.</p>
+                <span class="module-id">MOD // 02</span>
+            </div>
+            <div class="feature-card">
+                <div class="card-corner top-left"></div>
+                <div class="card-corner bottom-right"></div>
+                <div class="feature-icon">🛡️</div>
+                <h3>Sub-Dermal Armor</h3>
+                <p>Self-healing kinetic lattice mesh built to absorb high-velocity impacts effortlessly.</p>
+                <span class="module-id">MOD // 03</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section id="specs" class="specs-section">
+        <div class="specs-container">
+            <div class="specs-info">
+                <h2>// SPECIFICATIONS</h2>
+                <ul class="spec-list">
+                    <li><span>Power Source:</span> Micro-Fusion Cell (72hr continuous load)</li>
+                    <li><span>Interface Port:</span> Type-C Neural Link / Direct Optical Sync</li>
+                    <li><span>Weight Addition:</span> +4.2kg Carbon Matrix Structure</li>
+                    <li><span>Operating Temp:</span> -40°C to +85°C Extreme Resilience</li>
+                </ul>
+            </div>
+            <div class="specs-terminal">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="terminal-title">nexus-kernel@v4 // root</span>
+                </div>
+                <div class="terminal-body" id="terminal-output">
+                    <p>> initializing kernel modules...</p>
+                    <p>> bio-sensor link established...</p>
+                    <p>> awaiting user directive...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="cyber-footer">
+        <p>&copy; 2026 NEXUS-X CYBERNETICS CORP. ALL RIGHTS RESERVED.</p>
+        <p class="footer-sub">SECURE ENCRYPTION LEVEL: QUANTUM-256</p>
+    </footer>
+
+    <!-- Interactive Deployment Modal -->
+    <div id="deploy-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>// INITIALIZE UPGRADE</h2>
+                <p>Submit bio-metric credentials for deployment scheduling.</p>
+            </div>
+            <form id="deploy-form" class="cyber-form">
+                <div class="form-group">
+                    <label for="agent-name">Subject Designation</label>
+                    <input type="text" id="agent-name" required placeholder="e.g., Agent-V">
+                </div>
+                <div class="form-group">
+                    <label for="agent-email">Neural Comm-Channel (Email)</label>
+                    <input type="email" id="agent-email" required placeholder="user@nexus.io">
+                </div>
+                <div class="form-group">
+                    <label for="tier-select">Select Augmentation Tier</label>
+                    <select id="tier-select">
+                        <option value="tier1">Tier 1: Standard Neural Link</option>
+                        <option value="tier2">Tier 2: Full Limb Actuators</option>
+                        <option value="tier3">Tier 3: Full-Spectrum Apex Cyborg</option>
+                    </select>
+                </div>
+                <button type="submit" class="cyber-btn-primary full-width">CONFIRM DEPLOYMENT</button>
+            </form>
+            <div id="form-success" class="success-message hidden">
+                <span class="success-icon">✔</span>
+                <h3>DEPLOYMENT QUEUED</h3>
+                <p>An integration specialist will contact your comm-channel shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
